@@ -1,1 +1,331 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Vornix — descubra produtos, novidades e ofertas em uma nova experiência de compras.">
+  <meta name="theme-color" content="#0b0b12">
+
+  <title>VORNIX — Descubra o novo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- AVISO SUPERIOR -->
+  <div class="announcement">
+    <p>✦ BEM-VINDO À VORNIX — DESCUBRA ALGO NOVO</p>
+  </div>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <a href="#inicio" class="logo">VORNIX<span>.</span></a>
+
+    <nav class="navigation" id="navigation">
+      <a href="#inicio">Início</a>
+      <a href="#categorias">Categorias</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre nós</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Pesquisar">⌕</button>
+      <button class="cart-button" id="cartButton">
+        ♧ Carrinho <span id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <!-- PESQUISA -->
+  <div class="search-bar" id="searchBar">
+    <input id="searchInput" type="search" placeholder="O que você está procurando?">
+  </div>
+
+  <main>
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="hero" id="inicio">
+      <div class="hero-background"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow">UMA NOVA EXPERIÊNCIA DE COMPRAS</span>
+
+        <h1>
+          Descubra o que<br>
+          <span>move você.</span>
+        </h1>
+
+        <p>
+          Tecnologia, estilo e novidades reunidos em um só lugar.
+          Encontre produtos que combinam com seu mundo.
+        </p>
+
+        <a href="#produtos" class="primary-button">
+          Explorar coleção <span>↗</span>
+        </a>
+
+        <div class="hero-note">
+          <span class="status-dot"></span>
+          NOVAS DESCOBERTAS COMEÇAM AQUI
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="art-circle circle-one"></div>
+        <div class="art-circle circle-two"></div>
+        <div class="art-letter">V</div>
+        <div class="art-caption">VORNIX / 001</div>
+      </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="features">
+      <div class="feature">
+        <span>✧</span>
+        <div>
+          <strong>Seleção especial</strong>
+          <small>Produtos escolhidos</small>
+        </div>
+      </div>
+
+      <div class="feature">
+        <span>◇</span>
+        <div>
+          <strong>Compra simplificada</strong>
+          <small>Experiência intuitiva</small>
+        </div>
+      </div>
+
+      <div class="feature">
+        <span>↗</span>
+        <div>
+          <strong>Novidades</strong>
+          <small>Descubra tendências</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIAS -->
+    <section class="categories section-container" id="categorias">
+      <div class="section-title">
+        <div>
+          <span class="eyebrow">EXPLORE</span>
+          <h2>Encontre seu estilo.</h2>
+        </div>
+        <p>Explore diferentes universos e descubra novidades.</p>
+      </div>
+
+      <div class="category-grid">
+        <a href="#produtos" class="category-card category-tech" data-category="tecnologia">
+          <span>01 / TECNOLOGIA</span>
+          <h3>Conecte-se<br>ao futuro.</h3>
+          <b>Explorar ↗</b>
+        </a>
+
+        <a href="#produtos" class="category-card category-accessories" data-category="acessorios">
+          <span>02 / ACESSÓRIOS</span>
+          <h3>Detalhes que<br>fazem diferença.</h3>
+          <b>Explorar ↗</b>
+        </a>
+
+        <a href="#produtos" class="category-card category-style" data-category="estilo">
+          <span>03 / ESTILO</span>
+          <h3>Seu jeito.<br>Sua identidade.</h3>
+          <b>Explorar ↗</b>
+        </a>
+      </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section class="products section-container" id="produtos">
+      <div class="section-title">
+        <div>
+          <span class="eyebrow">VITRINE VORNIX</span>
+          <h2>Descubra nossos produtos.</h2>
+        </div>
+        <span class="product-count">COLEÇÃO / 2026</span>
+      </div>
+
+      <div class="product-toolbar">
+        <div class="filters">
+          <button class="filter active" data-filter="todos">Todos</button>
+          <button class="filter" data-filter="tecnologia">Tecnologia</button>
+          <button class="filter" data-filter="acessorios">Acessórios</button>
+          <button class="filter" data-filter="estilo">Estilo</button>
+        </div>
+
+        <select id="sortProducts" aria-label="Ordenar produtos">
+          <option value="default">Ordenar por</option>
+          <option value="lowest">Menor preço</option>
+          <option value="highest">Maior preço</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="product-card" data-category="tecnologia" data-name="fone bluetooth" data-price="129.90">
+          <div class="product-image image-one">
+            <span class="product-visual">🎧</span>
+            <span class="product-label">DESTAQUE</span>
+          </div>
+          <div class="product-info">
+            <small>TECNOLOGIA</small>
+            <h3>Fone Bluetooth</h3>
+            <p>Liberdade para ouvir suas músicas.</p>
+            <div class="product-bottom">
+              <strong>R$ 129,90</strong>
+              <button class="add-button" data-product="Fone Bluetooth" data-price="129.90">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="acessorios" data-name="relogio moderno" data-price="189.90">
+          <div class="product-image image-two">
+            <span class="product-visual">⌚</span>
+            <span class="product-label">NOVO</span>
+          </div>
+          <div class="product-info">
+            <small>ACESSÓRIOS</small>
+            <h3>Relógio Moderno</h3>
+            <p>Elegância para qualquer momento.</p>
+            <div class="product-bottom">
+              <strong>R$ 189,90</strong>
+              <button class="add-button" data-product="Relógio Moderno" data-price="189.90">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="tecnologia" data-name="caixa de som" data-price="99.90">
+          <div class="product-image image-three">
+            <span class="product-visual">🔊</span>
+          </div>
+          <div class="product-info">
+            <small>TECNOLOGIA</small>
+            <h3>Caixa de Som</h3>
+            <p>Som para acompanhar seu ritmo.</p>
+            <div class="product-bottom">
+              <strong>R$ 99,90</strong>
+              <button class="add-button" data-product="Caixa de Som" data-price="99.90">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="estilo" data-name="mochila urbana" data-price="149.90">
+          <div class="product-image image-four">
+            <span class="product-visual">🎒</span>
+          </div>
+          <div class="product-info">
+            <small>ESTILO</small>
+            <h3>Mochila Urbana</h3>
+            <p>Praticidade para sua rotina.</p>
+            <div class="product-bottom">
+              <strong>R$ 149,90</strong>
+              <button class="add-button" data-product="Mochila Urbana" data-price="149.90">+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-message" id="emptyMessage" hidden>Nenhum produto encontrado.</p>
+    </section>
+
+    <!-- BANNER SECUNDÁRIO -->
+    <section class="promo">
+      <div class="promo-content">
+        <span class="eyebrow">VORNIX / YOUR NEXT DISCOVERY</span>
+        <h2>O próximo favorito<br>pode estar aqui.</h2>
+        <p>Uma seleção em constante evolução. Fique de olho nas novidades.</p>
+        <a href="#produtos" class="secondary-button">Conhecer a vitrine ↗</a>
+      </div>
+      <div class="promo-decoration">V.</div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="about section-container" id="sobre">
+      <span class="eyebrow">SOBRE A VORNIX</span>
+      <h2>Mais do que comprar.<br><span>Descobrir possibilidades.</span></h2>
+      <p>
+        A Vornix nasce com a proposta de reunir produtos interessantes
+        em uma experiência digital moderna, simples e organizada.
+        Queremos tornar cada descoberta especial.
+      </p>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter section-container">
+      <div>
+        <span class="eyebrow">FIQUE POR DENTRO</span>
+        <h2>Novidades no seu radar.</h2>
+        <p>Receba informações sobre lançamentos e novidades.</p>
+      </div>
+
+      <form id="newsletterForm">
+        <input type="email" placeholder="Seu melhor e-mail" required>
+        <button type="submit">Cadastrar ↗</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer" id="contato">
+    <div class="footer-top">
+      <div>
+        <a href="#inicio" class="logo">VORNIX<span>.</span></a>
+        <p>Descubra o novo. Encontre o seu próximo favorito.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="mailto:contato@vornix.com.br">Contato</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 VORNIX. Todos os direitos reservados.</span>
+      <span>UMA NOVA FORMA DE DESCOBRIR.</span>
+    </div>
+  </footer>
+
+  <!-- CARRINHO -->
+  <div class="cart-overlay" id="cartOverlay">
+    <aside class="cart-panel">
+      <div class="cart-header">
+        <h2>Seu carrinho</h2>
+        <button id="closeCart" aria-label="Fechar carrinho">✕</button>
+      </div>
+
+      <div id="cartItems" class="cart-items">
+        <p class="cart-empty">Seu carrinho está vazio.</p>
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cartTotal">R$ 0,00</strong>
+        </div>
+        <button class="checkout-button" id="checkoutButton">
+          Finalizar compra
+        </button>
+        <small>Ambiente de demonstração. Nenhum pagamento será realizado.</small>
+      </div>
+    </aside>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
+
