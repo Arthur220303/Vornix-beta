@@ -4,453 +4,305 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Vornix - Tecnologia, inovação e descobertas.">
-  <meta name="theme-color" content="#ffffff">
-
-  <title>VORNIX | Tecnologia e Inovação</title>
-
+  <meta name="description" content="Vornix — tecnologia, inovação e ofertas para o seu dia a dia.">
+  <title>Vornix | Tecnologia para todos</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
 </head>
-
 <body>
 
-  <!-- AVISO -->
-  <div class="top-bar">
-    <p>⚡ VORNIX — TECNOLOGIA QUE MOVE O FUTURO</p>
+  <div class="topbar">
+    <p>🚚 Entrega para todo o Brasil</p>
+    <p>Ofertas especiais todos os dias</p>
   </div>
 
-  <!-- CABEÇALHO -->
-  <header class="site-header">
-    <div class="header-container">
+  <header class="header">
+    <a href="#" class="logo">vor<span>nix</span><i>.</i></a>
 
-      <a href="#inicio" class="logo">
-        VOR<span>NIX</span><small>.</small>
-      </a>
-
-      <nav class="main-nav" id="mainNav">
-        <a href="#inicio">Início</a>
-        <a href="#categorias">Categorias</a>
-        <a href="#produtos">Produtos</a>
-        <a href="#ofertas">Ofertas</a>
-        <a href="#sobre">Sobre</a>
-      </nav>
-
-      <div class="header-actions">
-        <form class="search-form" id="searchForm">
-          <input
-            type="search"
-            id="searchInput"
-            placeholder="Buscar produtos..."
-            aria-label="Buscar produtos">
-          <button type="submit" aria-label="Pesquisar">⌕</button>
-        </form>
-
-        <button class="header-cart" id="cartButton" type="button">
-          🛒 <span>Carrinho</span>
-          <b id="cartCount">0</b>
-        </button>
-
-        <button class="mobile-menu" id="menuButton" type="button"
-          aria-label="Abrir menu">☰</button>
-      </div>
-
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="O que você está procurando?">
+      <button id="searchButton" aria-label="Pesquisar">⌕</button>
     </div>
+
+    <button class="cart-button" id="openCart">
+      🛒 <span>Meu carrinho</span>
+      <b id="cartCount">0</b>
+    </button>
   </header>
 
+  <nav class="navigation">
+    <a href="#inicio">Início</a>
+    <a href="#categorias">Categorias</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#ofertas">Ofertas</a>
+    <a href="#sobre">Sobre nós</a>
+  </nav>
+
   <main>
-
-    <!-- BANNER PRINCIPAL -->
     <section class="hero" id="inicio">
-
-      <div class="hero-container">
-
-        <div class="hero-content">
-
-          <span class="hero-label">
-            <span class="live-dot"></span>
-            O FUTURO ESTÁ AQUI
-          </span>
-
-          <h1>
-            Tecnologia que
-            transforma o
-            <span>seu mundo.</span>
-          </h1>
-
-          <p>
-            Descubra produtos, inovação e tecnologia em
-            uma experiência de compras feita para você.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="#produtos" class="btn-primary">
-              Explorar produtos ↗
-            </a>
-
-            <a href="#sobre" class="btn-secondary">
-              Conheça a Vornix
-            </a>
-          </div>
-
-          <div class="hero-trust">
-            <span>✦ Tecnologia</span>
-            <span>✦ Inovação</span>
-            <span>✦ Experiência</span>
-          </div>
-
+      <div class="hero-content">
+        <span class="eyebrow">TECNOLOGIA QUE CONECTA</span>
+        <h1>O futuro da tecnologia está <span>na sua mão.</span></h1>
+        <p>Descubra produtos incríveis, qualidade e inovação para transformar seu dia a dia.</p>
+        <a href="#produtos" class="primary-button">Explorar produtos <span>→</span></a>
+        <div class="hero-trust">
+          <span>✓ Produtos selecionados</span>
+          <span>✓ Ofertas especiais</span>
         </div>
-
-        <div class="hero-visual">
-          <div class="hero-image-frame">
-            <img
-              src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1000"
-              alt="Tecnologia e equipamentos modernos">
-          </div>
-
-          <div class="floating-card">
-            <span>VORNIX EXPERIENCE</span>
-            <strong>Explore o novo.</strong>
-            <small>TECNOLOGIA / 2026</small>
-          </div>
-        </div>
-
       </div>
-
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=900&q=85" alt="Produtos eletrônicos e tecnologia">
+        <div class="floating-card">
+          <span>VORNIX SELECTION</span>
+          <strong>Tecnologia sem limites.</strong>
+        </div>
+      </div>
+      <div class="hero-decoration"></div>
     </section>
 
-    <!-- BENEFÍCIOS -->
     <section class="benefits">
-
-      <div class="benefit-item">
-        <span>✦</span>
-        <div>
-          <strong>Seleção tecnológica</strong>
-          <small>Produtos selecionados</small>
-        </div>
-      </div>
-
-      <div class="benefit-item">
-        <span>◇</span>
-        <div>
-          <strong>Experiência simples</strong>
-          <small>Navegação intuitiva</small>
-        </div>
-      </div>
-
-      <div class="benefit-item">
-        <span>↗</span>
-        <div>
-          <strong>Novidades</strong>
-          <small>Descubra tendências</small>
-        </div>
-      </div>
-
+      <article><span>🚚</span><div><strong>Entrega nacional</strong><small>Consulte as condições</small></div></article>
+      <article><span>🔒</span><div><strong>Compra segura</strong><small>Proteção e transparência</small></div></article>
+      <article><span>💬</span><div><strong>Atendimento</strong><small>Estamos aqui para ajudar</small></div></article>
+      <article><span>✨</span><div><strong>Novidades</strong><small>Descubra novos produtos</small></div></article>
     </section>
 
-    <!-- CATEGORIAS -->
-    <section class="section-container categories" id="categorias">
-
+    <section class="section" id="categorias">
       <div class="section-heading">
-        <div>
-          <span class="section-label">EXPLORE A VORNIX</span>
-          <h2>Encontre sua próxima descoberta.</h2>
-          <p>Explore nossos universos de tecnologia.</p>
-        </div>
-
-        <a href="#produtos" class="text-link">
-          Ver produtos ↗
-        </a>
+        <div><span class="eyebrow">EXPLORE A VORNIX</span><h2>Encontre sua categoria</h2></div>
+        <p>Tecnologia para todos os momentos.</p>
       </div>
 
       <div class="category-grid">
-
-        <a href="#produtos" class="category-card">
-          <div class="category-image">
-            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=600"
-              alt="Equipamentos eletrônicos">
-          </div>
-          <div class="category-info">
-            <span>01</span>
-            <h3>Eletrônicos</h3>
-            <p>Tecnologia para seu dia.</p>
-          </div>
+        <a href="#produtos" class="category-card" data-category="smartphones">
+          <div class="category-icon">📱</div><strong>Smartphones</strong><small>Celulares e acessórios</small>
         </a>
-
-        <a href="#produtos" class="category-card">
-          <div class="category-image">
-            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
-              alt="Relógio moderno">
-          </div>
-          <div class="category-info">
-            <span>02</span>
-            <h3>Acessórios</h3>
-            <p>Detalhes que fazem diferença.</p>
-          </div>
+        <a href="#produtos" class="category-card" data-category="computadores">
+          <div class="category-icon">💻</div><strong>Computadores</strong><small>Notebooks e periféricos</small>
         </a>
-
-        <a href="#produtos" class="category-card">
-          <div class="category-image">
-            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
-              alt="Fones de ouvido">
-          </div>
-          <div class="category-info">
-            <span>03</span>
-            <h3>Áudio</h3>
-            <p>Uma nova experiência sonora.</p>
-          </div>
+        <a href="#produtos" class="category-card" data-category="audio">
+          <div class="category-icon">🎧</div><strong>Áudio</strong><small>Som e fones</small>
         </a>
-
-        <a href="#produtos" class="category-card">
-          <div class="category-image">
-            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600"
-              alt="Câmera fotográfica">
-          </div>
-          <div class="category-info">
-            <span>04</span>
-            <h3>Fotografia</h3>
-            <p>Registre cada momento.</p>
-          </div>
+        <a href="#produtos" class="category-card" data-category="acessorios">
+          <div class="category-icon">⌚</div><strong>Acessórios</strong><small>Mais praticidade</small>
         </a>
-
       </div>
     </section>
 
-    <!-- PRODUTOS -->
-    <section class="section-container products" id="produtos">
+    <section class="promo" id="ofertas">
+      <div>
+        <span class="eyebrow">OFERTAS VORNIX</span>
+        <h2>Uma nova experiência começa com a tecnologia certa.</h2>
+        <p>Explore nossa seleção especial de produtos.</p>
+        <a href="#produtos" class="light-button">Ver produtos →</a>
+      </div>
+      <div class="promo-symbol">V.</div>
+    </section>
 
+    <section class="section" id="produtos">
       <div class="section-heading">
-        <div>
-          <span class="section-label">VITRINE VORNIX</span>
-          <h2>Tecnologia em destaque.</h2>
-          <p>Confira nossa seleção de produtos.</p>
-        </div>
-
-        <select id="sortProducts" aria-label="Ordenar produtos">
-          <option value="default">Em destaque</option>
-          <option value="lowest">Menor preço</option>
-          <option value="highest">Maior preço</option>
+        <div><span class="eyebrow">NOSSA VITRINE</span><h2>Produtos em destaque</h2></div>
+        <select id="sortSelect" aria-label="Ordenar produtos">
+          <option value="default">Mais relevantes</option>
+          <option value="low">Menor preço</option>
+          <option value="high">Maior preço</option>
         </select>
       </div>
 
-      <div class="product-filters">
+      <div class="filter-list">
         <button class="filter active" data-filter="todos">Todos</button>
-        <button class="filter" data-filter="eletronicos">Eletrônicos</button>
-        <button class="filter" data-filter="acessorios">Acessórios</button>
+        <button class="filter" data-filter="smartphones">Smartphones</button>
+        <button class="filter" data-filter="computadores">Computadores</button>
         <button class="filter" data-filter="audio">Áudio</button>
+        <button class="filter" data-filter="acessorios">Acessórios</button>
       </div>
 
       <div class="product-grid" id="productGrid">
 
-        <article class="product-card"
-          data-category="audio" data-price="149.90">
-
-          <div class="product-image">
-            <span class="product-tag">DESTAQUE</span>
-            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700"
-              alt="Fone de ouvido moderno">
-          </div>
-
-          <div class="product-details">
-            <small>ÁUDIO</small>
-            <h3>Fone Bluetooth</h3>
-            <p>Qualidade sonora e liberdade.</p>
-            <div class="product-price">R$ 149,90</div>
-            <button class="add-to-cart"
-              data-id="fone" data-name="Fone Bluetooth"
-              data-price="149.90">Adicionar ao carrinho +</button>
-          </div>
+        <article class="product-card" data-category="smartphones" data-price="1899">
+          <div class="product-image"><span class="tag">Destaque</span><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=85" alt="Smartphone"></div>
+          <div class="product-info"><small>SMARTPHONES</small><h3>Smartphone Vornix Pro</h3><p>Design moderno e alto desempenho.</p><div class="price">R$ 1.899,00</div><button class="add-cart" data-name="Smartphone Vornix Pro" data-price="1899">Adicionar ao carrinho</button></div>
         </article>
 
-        <article class="product-card"
-          data-category="acessorios" data-price="189.90">
-
-          <div class="product-image">
-            <span class="product-tag">NOVO</span>
-            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700"
-              alt="Relógio moderno">
-          </div>
-
-          <div class="product-details">
-            <small>ACESSÓRIOS</small>
-            <h3>Relógio Moderno</h3>
-            <p>Elegância e tecnologia.</p>
-            <div class="product-price">R$ 189,90</div>
-            <button class="add-to-cart"
-              data-id="relogio" data-name="Relógio Moderno"
-              data-price="189.90">Adicionar ao carrinho +</button>
-          </div>
+        <article class="product-card" data-category="audio" data-price="249">
+          <div class="product-image"><span class="tag green">Oferta</span><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=85" alt="Fone de ouvido"></div>
+          <div class="product-info"><small>ÁUDIO</small><h3>Headphone Wireless</h3><p>Liberdade para ouvir suas músicas.</p><div class="price">R$ 249,00</div><button class="add-cart" data-name="Headphone Wireless" data-price="249">Adicionar ao carrinho</button></div>
         </article>
 
-        <article class="product-card"
-          data-category="eletronicos" data-price="329.90">
-
-          <div class="product-image">
-            <span class="product-tag">OFERTA</span>
-            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=700"
-              alt="Câmera fotográfica">
-          </div>
-
-          <div class="product-details">
-            <small>ELETRÔNICOS</small>
-            <h3>Câmera Compacta</h3>
-            <p>Capture seus melhores momentos.</p>
-            <div class="product-price">R$ 329,90</div>
-            <button class="add-to-cart"
-              data-id="camera" data-name="Câmera Compacta"
-              data-price="329.90">Adicionar ao carrinho +</button>
-          </div>
+        <article class="product-card" data-category="computadores" data-price="3299">
+          <div class="product-image"><span class="tag">Tecnologia</span><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=85" alt="Notebook"></div>
+          <div class="product-info"><small>COMPUTADORES</small><h3>Notebook Performance</h3><p>Produtividade para todos os desafios.</p><div class="price">R$ 3.299,00</div><button class="add-cart" data-name="Notebook Performance" data-price="3299">Adicionar ao carrinho</button></div>
         </article>
 
-        <article class="product-card"
-          data-category="audio" data-price="99.90">
-
-          <div class="product-image">
-            <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=700"
-              alt="Caixa de som">
-          </div>
-
-          <div class="product-details">
-            <small>ÁUDIO</small>
-            <h3>Caixa de Som</h3>
-            <p>Som para acompanhar você.</p>
-            <div class="product-price">R$ 99,90</div>
-            <button class="add-to-cart"
-              data-id="caixa" data-name="Caixa de Som"
-              data-price="99.90">Adicionar ao carrinho +</button>
-          </div>
+        <article class="product-card" data-category="acessorios" data-price="399">
+          <div class="product-image"><span class="tag green">Novidade</span><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=85" alt="Relógio inteligente"></div>
+          <div class="product-info"><small>ACESSÓRIOS</small><h3>Smartwatch Connect</h3><p>Praticidade conectada ao seu pulso.</p><div class="price">R$ 399,00</div><button class="add-cart" data-name="Smartwatch Connect" data-price="399">Adicionar ao carrinho</button></div>
         </article>
 
+        <article class="product-card" data-category="audio" data-price="179">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600&q=85" alt="Fones sem fio"></div>
+          <div class="product-info"><small>ÁUDIO</small><h3>Fone Bluetooth</h3><p>Som envolvente para sua rotina.</p><div class="price">R$ 179,00</div><button class="add-cart" data-name="Fone Bluetooth" data-price="179">Adicionar ao carrinho</button></div>
+        </article>
+
+        <article class="product-card" data-category="acessorios" data-price="129">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&q=85" alt="Acessório eletrônico"></div>
+          <div class="product-info"><small>ACESSÓRIOS</small><h3>Acessório Tech</h3><p>Mais funcionalidade no seu dia.</p><div class="price">R$ 129,00</div><button class="add-cart" data-name="Acessório Tech" data-price="129">Adicionar ao carrinho</button></div>
+        </article>
+
+        <article class="product-card" data-category="computadores" data-price="499">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=600&q=85" alt="Mouse para computador"></div>
+          <div class="product-info"><small>COMPUTADORES</small><h3>Mouse Precision</h3><p>Conforto e precisão nos movimentos.</p><div class="price">R$ 499,00</div><button class="add-cart" data-name="Mouse Precision" data-price="499">Adicionar ao carrinho</button></div>
+        </article>
+
+        <article class="product-card" data-category="smartphones" data-price="89">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1601593346740-925612772716?w=600&q=85" alt="Acessório para celular"></div>
+          <div class="product-info"><small>SMARTPHONES</small><h3>Acessório Mobile</h3><p>Seu celular ainda mais completo.</p><div class="price">R$ 89,00</div><button class="add-cart" data-name="Acessório Mobile" data-price="89">Adicionar ao carrinho</button></div>
+        </article>
       </div>
-
-      <p id="emptyMessage" hidden>Nenhum produto encontrado.</p>
-
+      <p class="empty-message" id="emptyMessage" hidden>Nenhum produto encontrado.</p>
     </section>
 
-    <!-- BANNER DE OFERTAS -->
-    <section class="offer-banner" id="ofertas">
-
-      <div class="offer-content">
-        <span>VORNIX / DISCOVER MORE</span>
-
-        <h2>O futuro da tecnologia começa com uma descoberta.</h2>
-
-        <p>
-          Explore possibilidades, conheça novidades e encontre
-          produtos que combinam com você.
-        </p>
-
-        <a href="#produtos">Explorar vitrine ↗</a>
-      </div>
-
-      <div class="offer-decoration">V.</div>
-
-    </section>
-
-    <!-- SOBRE -->
-    <section class="section-container about" id="sobre">
-
-      <span class="section-label">NOSSA IDENTIDADE</span>
-
-      <h2>Não é apenas tecnologia.<br>
-        <span>É descobrir o próximo passo.</span>
-      </h2>
-
-      <p>
-        A Vornix é um projeto que busca unir tecnologia,
-        inovação e praticidade em uma experiência digital
-        moderna, acessível e intuitiva.
-      </p>
-
-    </section>
-
-    <!-- NEWSLETTER -->
-    <section class="newsletter">
-
+    <section class="about-section" id="sobre">
+      <div class="about-mark">V.</div>
       <div>
-        <span class="section-label">FIQUE CONECTADO</span>
-        <h2>As novidades chegam primeiro aqui.</h2>
-        <p>Acompanhe as próximas descobertas da Vornix.</p>
+        <span class="eyebrow">SOBRE A VORNIX</span>
+        <h2>Mais que tecnologia. Uma nova forma de conectar você.</h2>
+        <p>A Vornix nasceu para aproximar pessoas da tecnologia, reunindo produtos, inovação e uma experiência simples de compra.</p>
       </div>
-
-      <form id="newsletterForm">
-        <input type="email" placeholder="Digite seu e-mail" required>
-        <button type="submit">Cadastrar ↗</button>
-      </form>
-
     </section>
 
+    <section class="newsletter">
+      <div><span class="eyebrow">FIQUE POR DENTRO</span><h2>Novidades direto para você.</h2><p>Cadastre seu e-mail para acompanhar as novidades da Vornix.</p></div>
+      <form id="newsletterForm"><input type="email" placeholder="Seu melhor e-mail" required><button type="submit">Quero receber →</button></form>
+    </section>
   </main>
 
-  <!-- RODAPÉ -->
-  <footer class="site-footer">
-
-    <div class="footer-container">
-
-      <div>
-        <a href="#inicio" class="logo">VOR<span>NIX</span><small>.</small></a>
-        <p>Tecnologia que move o seu mundo.</p>
-      </div>
-
-      <div>
-        <h3>Navegação</h3>
-        <a href="#inicio">Início</a>
-        <a href="#categorias">Categorias</a>
-        <a href="#produtos">Produtos</a>
-      </div>
-
-      <div>
-        <h3>Vornix</h3>
-        <a href="#sobre">Sobre nós</a>
-        <a href="#contato">Contato</a>
-      </div>
-
-    </div>
-
-    <div class="footer-bottom" id="contato">
-      © 2026 VORNIX. Todos os direitos reservados.
-      <span>INNOVATION / TECHNOLOGY / EXPERIENCE</span>
-    </div>
-
+  <footer>
+    <a href="#" class="logo footer-logo">vor<span>nix</span><i>.</i></a>
+    <p>Tecnologia para todos. Inovação para o seu dia a dia.</p>
+    <div class="footer-bottom"><span>© 2026 Vornix. Projeto demonstrativo.</span><span>Feito para conectar.</span></div>
   </footer>
 
-  <!-- CARRINHO -->
-  <div class="cart-overlay" id="cartOverlay">
-
-    <aside class="cart-panel">
-
-      <div class="cart-header">
-        <h2>Meu carrinho</h2>
-        <button id="closeCart" type="button">✕</button>
-      </div>
-
-      <div class="cart-items" id="cartItems">
-        <p>Seu carrinho está vazio.</p>
-      </div>
-
-      <div class="cart-footer">
-        <div class="cart-total">
-          <span>Total:</span>
-          <strong id="cartTotal">R$ 0,00</strong>
-        </div>
-
-        <button id="checkoutButton" type="button">
-          Finalizar compra
-        </button>
-
-        <small>Loja em fase de demonstração.</small>
-      </div>
-
-    </aside>
-
-  </div>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Carrinho de compras">
+    <div class="cart-header"><h2>Meu carrinho</h2><button id="closeCart" aria-label="Fechar carrinho">✕</button></div>
+    <div id="cartItems"><p class="cart-empty">Seu carrinho está vazio.</p></div>
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+    <p class="cart-note">Demonstração: esta loja ainda não processa pagamentos.</p>
+  </aside>
 
   <div class="toast" id="toast" role="status"></div>
 
+  <script>
+    const money = value => value.toLocaleString('pt-BR', {style:'currency',currency:'BRL'});
+    const products = [...document.querySelectorAll('.product-card')];
+    const searchInput = document.getElementById('searchInput');
+    const emptyMessage = document.getElementById('emptyMessage');
+    let activeFilter = 'todos';
+    let cart = [];
+
+    function renderProducts() {
+      const term = searchInput.value.toLowerCase().trim();
+      let visible = 0;
+      products.forEach(card => {
+        const matchesText = card.innerText.toLowerCase().includes(term);
+        const matchesFilter = activeFilter === 'todos' || card.dataset.category === activeFilter;
+        card.hidden = !(matchesText && matchesFilter);
+        if (!card.hidden) visible++;
+      });
+      emptyMessage.hidden = visible > 0;
+    }
+
+    document.querySelectorAll('.filter').forEach(button => {
+      button.addEventListener('click', () => {
+        document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
+        button.classList.add('active');
+        activeFilter = button.dataset.filter;
+        renderProducts();
+      });
+    });
+
+    document.querySelectorAll('.category-card').forEach(card => {
+      card.addEventListener('click', () => {
+        activeFilter = card.dataset.category;
+        document.querySelectorAll('.filter').forEach(b => b.classList.toggle('active', b.dataset.filter === activeFilter));
+        renderProducts();
+      });
+    });
+
+    searchInput.addEventListener('input', renderProducts);
+    document.getElementById('searchButton').addEventListener('click', () => {
+      document.getElementById('produtos').scrollIntoView({behavior:'smooth'});
+      renderProducts();
+    });
+
+    document.getElementById('sortSelect').addEventListener('change', event => {
+      const grid = document.getElementById('productGrid');
+      const sorted = [...products].sort((a,b) => {
+        const diff = Number(a.dataset.price) - Number(b.dataset.price);
+        return event.target.value === 'low' ? diff : event.target.value === 'high' ? -diff : 0;
+      });
+      sorted.forEach(card => grid.appendChild(card));
+    });
+
+    function updateCart() {
+      document.getElementById('cartCount').textContent = cart.reduce((sum,item) => sum + item.quantity, 0);
+      document.getElementById('cartTotal').textContent = money(cart.reduce((sum,item) => sum + item.price * item.quantity, 0));
+      const area = document.getElementById('cartItems');
+      area.innerHTML = '';
+      if (!cart.length) {
+        area.innerHTML = '<p class="cart-empty">Seu carrinho está vazio.</p>';
+        return;
+      }
+      cart.forEach((item,index) => {
+        const row = document.createElement('div');
+        row.className = 'cart-item';
+        const name = document.createElement('strong');
+        name.textContent = item.name;
+        const price = document.createElement('span');
+        price.textContent = money(item.price) + ' × ' + item.quantity;
+        const remove = document.createElement('button');
+        remove.textContent = 'Remover';
+        remove.addEventListener('click', () => { cart.splice(index,1); updateCart(); });
+        row.append(name,price,remove);
+        area.appendChild(row);
+      });
+    }
+
+    document.querySelectorAll('.add-cart').forEach(button => {
+      button.addEventListener('click', () => {
+        const name = button.dataset.name;
+        const price = Number(button.dataset.price);
+        const existing = cart.find(item => item.name === name);
+        if (existing) existing.quantity++;
+        else cart.push({name,price,quantity:1});
+        updateCart();
+        showToast('Produto adicionado ao carrinho!');
+      });
+    });
+
+    const panel = document.getElementById('cartPanel');
+    const backdrop = document.getElementById('cartBackdrop');
+    function openCart() { panel.classList.add('visible'); backdrop.classList.add('visible'); }
+    function closeCart() { panel.classList.remove('visible'); backdrop.classList.remove('visible'); }
+    document.getElementById('openCart').addEventListener('click',openCart);
+    document.getElementById('closeCart').addEventListener('click',closeCart);
+    backdrop.addEventListener('click',closeCart);
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.add('visible');
+      setTimeout(() => toast.classList.remove('visible'),2200);
+    }
+
+    document.getElementById('newsletterForm').addEventListener('submit',event => {
+      event.preventDefault();
+      showToast('Cadastro demonstrativo recebido!');
+      event.target.reset();
+    });
+  </script>
 </body>
 </html>
